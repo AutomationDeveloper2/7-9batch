@@ -1,0 +1,12 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="2" errors="0" time="5.065829">
+<testsuite name="Assertion.spec.ts" timestamp="2026-12-08T13:55:32.422Z" hostname="chromium" tests="2" failures="0" skipped="2" time="1.895" errors="0">
+<testcase name="soft assertion" classname="Assertion.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="custom message" classname="Assertion.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>

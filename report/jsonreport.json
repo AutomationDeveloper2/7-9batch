@@ -1,0 +1,226 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/Assertion.spec.ts"
+    ],
+    "configFile": "C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\playwright.config.ts",
+    "rootDir": "C:/Users/Qsp/Desktop/juniortestengineer1/7-9batch/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Qsp/Desktop/juniortestengineer1/7-9batch/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Qsp/Desktop/juniortestengineer1/7-9batch/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\tests",
+        "snapshotDir": "C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "actionTimeout": 25000,
+          "testIdAttribute": "data-test",
+          "trace": "on-first-retry",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "open": "always"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "report/junitreport.xml"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "report/jsonreport.json"
+        }
+      ],
+      [
+        "C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "Assertion.spec.ts",
+      "file": "Assertion.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "soft assertion",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "interrupted",
+                  "duration": 1895,
+                  "error": {
+                    "message": "Error: page.goto: net::ERR_ABORTED at https://demowebshop.tricentis.com/\nCall log:\n\u001b[2m  - navigating to \"https://demowebshop.tricentis.com/\", waiting until \"load\"\u001b[22m\n",
+                    "stack": "Error: page.goto: net::ERR_ABORTED at https://demowebshop.tricentis.com/\nCall log:\n\u001b[2m  - navigating to \"https://demowebshop.tricentis.com/\", waiting until \"load\"\u001b[22m\n\n    at C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\tests\\Assertion.spec.ts:79:12",
+                    "location": {
+                      "file": "C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\tests\\Assertion.spec.ts",
+                      "column": 12,
+                      "line": 79
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 77 |\u001b[39m\n \u001b[90m 78 |\u001b[39m test\u001b[33m.\u001b[39monly(\u001b[32m\"soft assertion\"\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 79 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m\"https://demowebshop.tricentis.com/\"\u001b[39m)\n \u001b[90m    |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m \u001b[90m//toHaveURL= !only excat match --> not partial match\u001b[39m\n \u001b[90m 82 |\u001b[39m \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[32m\"https://demowebshop.tricentis.com/\"\u001b[39m)\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\tests\\Assertion.spec.ts",
+                        "column": 12,
+                        "line": 79
+                      },
+                      "message": "Error: page.goto: net::ERR_ABORTED at https://demowebshop.tricentis.com/\nCall log:\n\u001b[2m  - navigating to \"https://demowebshop.tricentis.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 77 |\u001b[39m\n \u001b[90m 78 |\u001b[39m test\u001b[33m.\u001b[39monly(\u001b[32m\"soft assertion\"\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 79 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m\"https://demowebshop.tricentis.com/\"\u001b[39m)\n \u001b[90m    |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m \u001b[90m//toHaveURL= !only excat match --> not partial match\u001b[39m\n \u001b[90m 82 |\u001b[39m \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[32m\"https://demowebshop.tricentis.com/\"\u001b[39m)\u001b[0m\n\u001b[2m    at C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\tests\\Assertion.spec.ts:79:12\u001b[22m"
+                    },
+                    {
+                      "message": "Error: browserContext.close: Test ended.\nBrowser logs:\n\n<launching> C:\\Users\\Qsp\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1248\\chrome-headless-shell-win64\\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\Qsp\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-oaRpE8 --remote-debugging-pipe --no-startup-window\n<launched> pid=10084"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T13:55:33.031Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\test-results\\Assertion-soft-assertion-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Qsp\\Desktop\\juniortestengineer1\\7-9batch\\tests\\Assertion.spec.ts",
+                    "column": 12,
+                    "line": 79
+                  }
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "485a1b9e53d08b59bbb0-0bf05c1f6a4da9f70cf9",
+          "file": "Assertion.spec.ts",
+          "line": 78,
+          "column": 6
+        },
+        {
+          "title": "custom message",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "485a1b9e53d08b59bbb0-90b639664cfb56c1bce9",
+          "file": "Assertion.spec.ts",
+          "line": 92,
+          "column": 6
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T13:55:32.319Z",
+    "duration": 5065.829,
+    "expected": 0,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
