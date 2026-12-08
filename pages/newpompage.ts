@@ -5,7 +5,6 @@ class loginPage{
      password:Locator;
      loginbutton:Locator;
      assertion:Locator;
-
      constructor(page:Page){
     this.page=page
     this.assertion=page.locator(".app_logo")
