@@ -4,8 +4,11 @@ class loginPage{
      username:Locator;
      password:Locator;
      loginbutton:Locator;
+     assertion:Locator;
+
      constructor(page:Page){
     this.page=page
+    this.assertion=page.locator(".app_logo")
     this.username= page.locator("#username")
     this.password= page.locator("#password")
     this.loginbutton= page.locator("#submit")
